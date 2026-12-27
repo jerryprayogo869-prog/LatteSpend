@@ -4,6 +4,41 @@
 @source '../../storage/framework/views/*.php';
 
 @theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-sans: 'Open Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji',
+        'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-heading: 'Poppins', 'Open Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+    /* Dark Espresso UI design tokens aligned with the LatteSpend authentication design. */
+    --color-espresso-bg: #191614;
+    --color-espresso-surface: #25201c;
+    --color-espresso-elevated: #2e2823;
+    --color-espresso-border: #362f2a;
+    --color-espresso-accent: #eab07d;
+    --color-espresso-accent-hover: #f2bf91;
+    --color-espresso-text: #f5efe6;
+    --color-espresso-muted: #a3968c;
+    --color-espresso-success: #7ec49b;
+    --color-espresso-danger: #e07a6c;
+    --color-espresso-warning: #e8c468;
+
+    --shadow-espresso-card: 0 20px 40px -15px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(234, 176, 125, 0.12);
+    --shadow-espresso-glow: 0 0 35px -8px rgba(234, 176, 125, 0.25);
+}
+
+@layer base {
+    h1,
+    h2,
+    h3 {
+        font-family: var(--font-heading);
+    }
+}
+
+@layer utilities {
+    /* Apply Verdana to small UI copy while preserving explicit font-mono on numeric amounts. */
+    .text-xs:not(.font-mono),
+    .text-\[11px\]:not(.font-mono),
+    .text-\[10px\]:not(.font-mono) {
+        font-family: Verdana, Geneva, sans-serif;
+    }
 }

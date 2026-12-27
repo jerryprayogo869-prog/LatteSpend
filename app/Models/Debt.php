@@ -27,6 +27,8 @@ class Debt extends Model
 
     public const STATUS_PARTIAL = 'partial';
 
+    public const STATUS_SETTLED = 'settled';
+
     public const STATUS_CLOSED = 'closed';
 
     /** @use HasFactory<DebtFactory> */

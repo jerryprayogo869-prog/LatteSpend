@@ -21,8 +21,8 @@ class DebtSettlementFactory extends Factory
     {
         return [
             'transaction_id' => Transaction::factory()->state([
-                'direction' => 'inflow',
-                'classification' => 'income',
+                'direction' => Transaction::DIRECTION_INFLOW,
+                'classification' => Transaction::CLASSIFICATION_OTHER,
                 'category_id' => null,
             ]),
             'debt_id' => Debt::factory(),
